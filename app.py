@@ -305,5 +305,8 @@ width="100%" height="300" style="border:0; border-radius:10px;">
 </html>
 """)
 
+import os
+
 if __name__ == "__main__":
-   app.run(host="0.0.0.0", port=10000)
+    port = int(os.environ.get("PORT", 10000))
+    app.run(host="0.0.0.0", port=port)
